@@ -25,6 +25,7 @@
 - Windows 10、.NET Framework 4.8、Visual Studio 2017（開啟 `legacy/AwInventory.sln`）
 - 本機 SQL Server 2017，已用 Release 附件的 `AdventureWorks-2017-patched.sql` 建好 AdventureWorks 資料庫
 - 執行一次 `db/lab-extras.sql`（建立庫存調整用的預存程序）
+- 可用 `docs/lab-env-prepare.ps1` 準備環境（安裝工具、設定 sa 與下列環境變數）；執行時會詢問 sa 密碼
 - 使用者層級環境變數（設定後要重開 Visual Studio）：
 
 | 變數 | 內容 | 沒設時的預設 |
